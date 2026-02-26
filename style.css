@@ -1,0 +1,15 @@
+h3{
+    color:greenyellow
+}
+h4{
+    color:green
+}
+.myclass{
+    color:orange
+}
+#myid{
+    color:brown
+}
+h5,p{
+    color:black
+}
